@@ -1,4 +1,6 @@
 Welcome to the pyinstaller wiki!
 
-This program 
+This program is very cool !
+
+Thank you
 
