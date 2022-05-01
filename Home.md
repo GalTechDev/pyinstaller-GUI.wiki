@@ -1,3 +1,4 @@
-Welcome to the pyinstaller-GUI wiki!
+Welcome to the pyinstaller wiki!
 
-bonjour
+This program 
+
