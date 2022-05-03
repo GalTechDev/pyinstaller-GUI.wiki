@@ -1,4 +1,4 @@
-Welcome to the pyinstaller wiki! ![](https://raw.githubusercontent.com/GalTechDev/pyinstaller-GUI/exe/Image/ico.png)
+Welcome to the pyinstaller wiki! ![](https://raw.githubusercontent.com/GalTechDev/pyinstaller-GUI/exe/Image/ico.png)\n
 Don't worry, this program was written by a pro. You will understand everything, no need to read a wiki because nobody likes to read a wiki lol
 
 Thank you
