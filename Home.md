@@ -6,7 +6,5 @@ Thank you
 
 ![My MAC CHICKEN](https://user-images.githubusercontent.com/101183524/166411983-5157f49d-f8b1-4203-ab3b-db5c20af2188.png)
 
-Wiki by WhiskyLeFou ![](https://avatars.githubusercontent.com/u/101183524?s=40&v=4)
-https://github.com/WhiskyLeFou
-Subscribe and active la cloche to see my future wikis !!!
+Wiki by WhiskyLeFou ![](https://avatars.githubusercontent.com/u/101183524?s=40&v=4) (https://github.com/WhiskyLeFou) Subscribe and active la cloche to see my future wikis !!!
 
