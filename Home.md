@@ -4,3 +4,4 @@ This program is very cool ! You can create cool .exe for your games made with Py
 
 Thank you
 
+![My MAC CHICKEN](https://user-images.githubusercontent.com/101183524/166411859-a35e0aa7-2b2f-4f50-ab6a-c6d22488942b.png)
